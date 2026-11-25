@@ -5,6 +5,7 @@
     nvidia-vaapi-driver
     SDL2
     dualsensectl
+    chiaki-ng
   ];
 
   services.flatpak = {

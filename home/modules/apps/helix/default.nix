@@ -36,7 +36,7 @@ in
     ./darcula-intellij.nix
   ];
 
-  xdg.configFile."helix/init.scm".source = ./init.scm;
+  # xdg.configFile."helix/init.scm".source = ./init.scm;
 
   home.packages = with pkgs; [
     typescript-language-server
@@ -46,7 +46,7 @@ in
   programs.helix = {
     enable = true;
 
-    package = pkgs.steelix;
+    # package = pkgs.steelix;
 
     extraPackages = with pkgs; [
       lua-language-server
@@ -78,22 +78,22 @@ in
       prettier
     ];
 
-    plugins = {
-      inherit (pkgs.helixPlugins)
-        oil-hx
-        steel-pty # include for libs..
-        case-hx
-        scooter-hx
-        grove-hx
-        ;
+    # plugins = {
+    #   inherit (pkgs.helixPlugins)
+    #     oil-hx
+    #     steel-pty # include for libs..
+    #     case-hx
+    #     scooter-hx
+    #     grove-hx
+    #     ;
 
-      "steel-pty-fish" = pkgs.fetchFromGitHub {
-        owner = "johron";
-        repo = "steel-pty-fish";
-        rev = "6f2d4c970359dc36c04abf992ab5e95bb1866788";
-        hash = "sha256-uXZxwgWKZD7QGIHcVIm337Cv+4TirHfQ4pF9gqJ79OI=";
-      };
-    };
+    #   "steel-pty-fish" = pkgs.fetchFromGitHub {
+    #     owner = "johron";
+    #     repo = "steel-pty-fish";
+    #     rev = "6f2d4c970359dc36c04abf992ab5e95bb1866788";
+    #     hash = "sha256-uXZxwgWKZD7QGIHcVIm337Cv+4TirHfQ4pF9gqJ79OI=";
+    #   };
+    # };
 
     settings = {
       theme = "darcula_intellij";
