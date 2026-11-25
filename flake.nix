@@ -22,10 +22,6 @@
     onthespot.url = "github:johron/onthespot";
     sonora.url = "github:sonorahq/sonora";
     sops-nix.url = "github:Mic92/sops-nix";
-    helix-plugins = {
-      url = "github:maxschipper/helix-plugins-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     dux = {
       url = "github:duxlabs-dev/dux-shell/stable";
@@ -52,7 +48,7 @@
       lib = inputs.nixpkgs.lib;
       hosts = import ./config/hosts.nix;
 
-      overlays = [ inputs.helix-plugins.overlays.default ];
+      overlays = [ ];
 
       mkHomeConfigurations =
         {
