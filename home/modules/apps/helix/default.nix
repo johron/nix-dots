@@ -97,9 +97,6 @@ in
       };
 
       keys = {
-        normal = {
-          space.B = ":blame-line";
-        };
         insert = {
           "C-h" = "move_char_left";
           "C-j" = "move_line_down";
