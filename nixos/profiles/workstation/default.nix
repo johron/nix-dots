@@ -1,4 +1,10 @@
-{ config, pkgs, lib, inputs, ... }:
+{
+  config,
+  pkgs,
+  lib,
+  inputs,
+  ...
+}:
 
 {
   imports = [
@@ -48,11 +54,12 @@
     webcamoid
     slack
     rage
+    signal-desktop
 
     inputs.something-x.packages.${pkgs.system}.something-x
     inputs.onthespot.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
-  
+
   services.samba = {
     enable = true;
     openFirewall = true;
@@ -92,7 +99,10 @@
       enable = true;
       defaultFonts = {
         sansSerif = [ "Adwaita Sans" ];
-        monospace = [ "JetBrains Mono" "Adwaita Mono" ];
+        monospace = [
+          "JetBrains Mono"
+          "Adwaita Mono"
+        ];
       };
     };
   };
@@ -148,7 +158,7 @@
 
   programs.nix-ld = {
     enable = true;
-    libraries = with pkgs; [];
+    libraries = with pkgs; [ ];
   };
 
   programs.firefox = {

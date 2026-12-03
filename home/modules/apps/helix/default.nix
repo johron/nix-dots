@@ -161,6 +161,10 @@ in
             };
           };
         };
+
+        kotlin-language-server = {
+          command = "kotlin-language-server";
+        };
       };
 
       language = [
@@ -246,6 +250,11 @@ in
           name = "prisma";
           auto-format = true;
           language-servers = [ "prisma-language-server" ];
+        }
+        {
+          name = "kotlin";
+          language-servers = [ "kotlin-language-server" ];
+          auto-format = true;
         }
       ];
     };
