@@ -16,6 +16,6 @@
     ../../../home/modules/apps/fish
     ../../../home/modules/apps/helix
     ../../../home/modules/apps/tmux
-
+    ../../../home/modules/apps/sunbird
   ];
 }
