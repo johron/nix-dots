@@ -7,12 +7,14 @@
     graphite-cli
     tmux
     live-server
+
+    jetbrains.idea
   ];
 
   programs.direnv = {
     enable = true;
-    enableBashIntegration = true; 
+    enableBashIntegration = true;
     enableFishIntegration = true;
-    nix-direnv.enable = true; 
+    nix-direnv.enable = true;
   };
 }

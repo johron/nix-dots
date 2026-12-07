@@ -71,6 +71,8 @@ in
       tailwindcss-language-server
 
       prettier
+
+      (pkgs.callPackage ./kotlin-lsp.nix { })
     ];
 
     settings = {
@@ -162,8 +164,9 @@ in
           };
         };
 
-        kotlin-language-server = {
-          command = "kotlin-language-server";
+        kotlin-lsp = {
+          command = "kotlin-lsp";
+          args = [ "--stdio" ];
         };
       };
 
@@ -253,8 +256,15 @@ in
         }
         {
           name = "kotlin";
-          language-servers = [ "kotlin-language-server" ];
+          language-servers = [ "kotlin-lsp" ];
           auto-format = true;
+          roots = [
+            "settings.gradle.kts"
+            "settings.gradle"
+            "build.gradle.kts"
+            "build.gradle"
+            "pom.xml"
+          ];
         }
       ];
     };
