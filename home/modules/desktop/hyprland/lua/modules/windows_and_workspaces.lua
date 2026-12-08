@@ -55,7 +55,7 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = { class = "sonora" },
+	match = { class = "com.norifm.nori" },
 	workspace = "12",
 })
 

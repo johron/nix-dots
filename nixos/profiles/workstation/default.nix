@@ -34,7 +34,6 @@
     lxqt.lxqt-policykit
     google-fonts
     ffmpeg_7-full
-    vesktop
     proton-vpn
     cups-pk-helper
     dgop

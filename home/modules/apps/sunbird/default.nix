@@ -1,5 +1,7 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
-  home.packages = [ (pkgs.callPackage ./sunbird.nix { }) ];
+  home.packages = [
+    inputs.sunbird.packages.${pkgs.stdenv.hostPlatform.system}.default
+  ];
 }

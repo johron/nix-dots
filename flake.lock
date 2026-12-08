@@ -437,6 +437,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_7": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixvim": {
       "inputs": {
         "flake-parts": "flake-parts_2",
@@ -507,7 +523,8 @@
         "onthespot": "onthespot",
         "something-x": "something-x",
         "sonora": "sonora",
-        "sops-nix": "sops-nix"
+        "sops-nix": "sops-nix",
+        "sunbird": "sunbird"
       }
     },
     "rust-overlay": {
@@ -612,6 +629,20 @@
         "repo": "sops-nix",
         "type": "github"
       }
+    },
+    "sunbird": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_7"
+      },
+      "locked": {
+        "path": "./home/modules/apps/sunbird",
+        "type": "path"
+      },
+      "original": {
+        "path": "./home/modules/apps/sunbird",
+        "type": "path"
+      },
+      "parent": []
     },
     "systems": {
       "locked": {
