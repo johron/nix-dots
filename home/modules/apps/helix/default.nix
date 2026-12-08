@@ -72,6 +72,8 @@ in
 
       prettier
 
+      zls
+
       (pkgs.callPackage ./kotlin-lsp.nix { })
     ];
 
@@ -160,6 +162,15 @@ in
           config = {
             prisma = {
               enableDiagnostics = true;
+            };
+          };
+        };
+
+        zls = {
+          command = lib.getExe pkgs.zls;
+          config = {
+            zls = {
+              enable_build_on_save = true;
             };
           };
         };
@@ -253,6 +264,22 @@ in
           name = "prisma";
           auto-format = true;
           language-servers = [ "prisma-language-server" ];
+        }
+        {
+          name = "zig";
+          language-servers = [ "zls" ];
+          auto-format = true;
+          formatter = {
+            command = "zig";
+            args = [
+              "fmt"
+              "--stdin"
+            ];
+          };
+          roots = [
+            "build.zig"
+            "build.zig.zon"
+          ];
         }
         {
           name = "kotlin";
