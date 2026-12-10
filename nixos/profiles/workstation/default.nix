@@ -36,7 +36,6 @@
     ffmpeg_7-full
     proton-vpn
     cups-pk-helper
-    dgop
     cava
     spotify
     #feishin
@@ -55,7 +54,7 @@
     rage
     signal-desktop
 
-    inputs.something-x.packages.${pkgs.system}.something-x
+    inputs.something-x.packages.${pkgs.stdenv.hostPlatform.system}.something-x
     inputs.onthespot.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.nori.packages.${pkgs.stdenv.hostPlatform.system}.nori-desktop
   ];
@@ -209,7 +208,7 @@
 
   qt.enable = true;
 
-  systemd.user.extraConfig = ''
-    DefaultTimeoutStopSec=10s
-  '';
+  systemd.user.settings.Manager = {
+    DefaultTimeoutStopSec = "10s";
+  };
 }

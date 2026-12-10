@@ -1,4 +1,10 @@
-{ config, pkgs, lib, inputs, ... }:
+{
+  config,
+  pkgs,
+  lib,
+  inputs,
+  ...
+}:
 
 let
   users = import ./../../../../config/users.nix;
@@ -18,17 +24,18 @@ in
   ];
 
   home.packages = with pkgs; [
-    dsearch
+    dux-search
+    dux-gop
   ];
 
   home.file.".config/DankMaterialShell/plugin_settings.json".source = ./plugin_settings.json;
 
   programs.dank-material-shell = {
     enable = true;
-    
+
     systemd = {
       enable = true;
-      restartIfChanged = true; 
+      restartIfChanged = true;
     };
 
     enableSystemMonitoring = true;

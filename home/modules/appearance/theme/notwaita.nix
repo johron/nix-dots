@@ -6,16 +6,23 @@ let
     sha256 = "sha256-P/F4NRBqz/6Ws9//qEKMYdqtfG5LdZa6jihqueZnx88==";
   };
 
-  notwaitaBlackCursor = pkgs.runCommand "notwaita-black-cursor" {
-    nativeBuildInputs = [ pkgs.xz pkgs.gnutar ];
-  } ''
-    mkdir -p $out/share/icons
-    tar -xJf ${notwaitaBlackSrc} -C $out/share/icons
-  '';
+  notwaitaBlackCursor =
+    pkgs.runCommand "notwaita-black-cursor"
+      {
+        nativeBuildInputs = [
+          pkgs.xz
+          pkgs.gnutar
+        ];
+      }
+      ''
+        mkdir -p $out/share/icons
+        tar -xJf ${notwaitaBlackSrc} -C $out/share/icons
+      '';
 in
 {
   home = {
     pointerCursor = {
+      enable = true;
       package = notwaitaBlackCursor;
       name = "Notwaita-Black";
       size = 20; # adjust size you want

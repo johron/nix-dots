@@ -8,7 +8,7 @@
     tmux
     live-server
 
-    jetbrains.idea
+    intellij-idea
   ];
 
   programs.direnv = {

@@ -3,6 +3,7 @@
   environment.systemPackages = with pkgs; [
     alsa-utils
     pavucontrol
+    pipewire.jack
   ];
 
   security.rtkit.enable = true;
@@ -11,6 +12,5 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
   };
 }

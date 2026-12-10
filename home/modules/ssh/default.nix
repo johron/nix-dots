@@ -41,50 +41,52 @@
   programs.ssh = {
     enable = true;
 
-    extraConfig = ''
-      IdentitiesOnly yes
-    '';
+    includes = [
+      config.sops.templates."ssh-moholt-pub".path
+    ];
 
-      includes = [
-        config.sops.templates."ssh-moholt-pub".path
-      ];
+    enableDefaultConfig = false;
 
-    matchBlocks = {
+    settings = {
+      "*" = {
+        IdentitiesOnly = "yes";
+      };
+
       "github.com" = {
-        hostname = "github.com";
-        user = "johron";
-        identityFile = config.sops.secrets."ssh/github-johron".path;
-        identitiesOnly = true;
+        HostName = "github.com";
+        User = "johron";
+        IdentityFile = config.sops.secrets."ssh/github-johron".path;
+        IdentitiesOnly = true;
       };
 
       "codeberg.org" = {
-        hostname = "codeberg.org";
-        user = "git";
-        identityFile = config.sops.secrets."ssh/codeberg-johron".path;
-        identitiesOnly = true;
+        Hostname = "codeberg.org";
+        User = "git";
+        IdentityFile = config.sops.secrets."ssh/codeberg-johron".path;
+        IdentitiesOnly = true;
       };
 
       "git.ntnu.no" = {
-        hostname = "git.ntnu.no";
-        user = "git";
-        identityFile = config.sops.secrets."ssh/ntnu-github-johanhr".path;
-        identitiesOnly = true;
+        Hostname = "git.ntnu.no";
+        User = "git";
+        IdentityFile = config.sops.secrets."ssh/ntnu-github-johanhr".path;
+        IdentitiesOnly = true;
       };
 
       "git.johron.no" = {
-        hostname = "git.johron.no";
-        user = "git";
-        port = 2244;
-        identityFile = config.sops.secrets."ssh/forgejo-johron".path;
-        identitiesOnly = true;
+        HostName = "git.johron.no";
+        User = "git";
+        Port = 2244;
+        IdentityFile = config.sops.secrets."ssh/forgejo-johron".path;
+        IdentitiesOnly = true;
       };
 
       "moholt" = {
-        hostname = "192.168.0.150";
-        user = "janitor";
-        port = 22;
-        identityFile = config.sops.secrets."ssh/moholt-janitor".path;
-        identitiesOnly = true;
+        HostName = "192.168.0.150";
+        User = "janitor";
+        Port = 22;
+        IdentityFile = config.sops.secrets."ssh/moholt-janitor".path;
+        IdentitiesOnly = true;
       };
     };
   };
