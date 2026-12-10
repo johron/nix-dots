@@ -2,12 +2,26 @@
 
 {
   networking = {
-    useDHCP = false; 
+    useDHCP = false;
 
-    networkmanager.enable = true; 
+    networkmanager.enable = true;
 
-    defaultGateway = "192.168.1.1";
-    nameservers = [ "1.1.1.1" "8.8.8.8" ];
+    interfaces.eth0.ipv4.addresses = [
+      {
+        address = "192.168.0.150";
+        prefixLength = 24;
+      }
+    ];
+
+    defaultGateway = {
+      address = "192.168.0.1";
+      interface = "eth0";
+    };
+
+    nameservers = [
+      "1.1.1.1"
+      "8.8.8.8"
+    ];
   };
 
   services.openssh = {
