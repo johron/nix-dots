@@ -18,7 +18,7 @@ let
     channel = "development";
     sha256 = "1c12ce8e1bc7c5b6a90bcc2de2cf85f51de03947c76538f117e437ce8fa523d7";
   };
-  loaderHash = "sha256-hfap/6JqUrynlUGTuF1T8G3JWeLfM23AZhaIHlByaz8=";
+  loaderHash = "sha256-oATc3veZGv+tT30+uqU2FXZuZ3Tm5eCVXvt7J48EuLA=";
 
   discord-phoenix = stdenvNoCC.mkDerivation {
     pname = "discord-phoenix-unwrapped";

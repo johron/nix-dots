@@ -463,6 +463,27 @@
         "type": "github"
       }
     },
+<<<<<<< HEAD
+=======
+    "nori": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_3"
+      },
+      "locked": {
+        "lastModified": 1796902687,
+        "narHash": "sha256-Gye8iR8tBIitEDjqldrQFMBx/eZjGxJT0aHh9fTS5do=",
+        "owner": "norifm",
+        "repo": "nori",
+        "rev": "40a475eb00fb73e2c136bf01a2267353f7a0911a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "norifm",
+        "repo": "nori",
+        "type": "github"
+      }
+    },
+>>>>>>> 774e31d61a8921b7a86abbb7c5a4dd33e33e6434
     "onthespot": {
       "inputs": {
         "nixpkgs": "nixpkgs_4"
