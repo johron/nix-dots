@@ -462,11 +462,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796876329,
-        "narHash": "sha256-Kh+D0cwffD7BvddVhhLt96+VZggcu20/suT8RyoBH6k=",
+        "lastModified": 1796902687,
+        "narHash": "sha256-Gye8iR8tBIitEDjqldrQFMBx/eZjGxJT0aHh9fTS5do=",
         "owner": "norifm",
         "repo": "nori",
-        "rev": "050c6a3fc46de5ee1aa6d1d18a81b9348a7df75d",
+        "rev": "40a475eb00fb73e2c136bf01a2267353f7a0911a",
         "type": "github"
       },
       "original": {
