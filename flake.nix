@@ -20,9 +20,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     onthespot.url = "github:johron/onthespot";
-    sonora.url = "github:sonorahq/sonora";
     sops-nix.url = "github:Mic92/sops-nix";
-    nori.url = "github:norifm/nori";
+    grieg.url = "github:johron/grieg";
 
     dux = {
       url = "github:duxlabs-dev/dux-shell/stable";

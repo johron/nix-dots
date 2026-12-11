@@ -17,7 +17,6 @@
 
     ../../../home/modules/apps/alacritty.nix
     ../../../home/modules/apps/firefox.nix
-    ../../../home/modules/apps/sonora.nix
     ../../../home/modules/apps/fish
     ../../../home/modules/apps/helix
     ../../../home/modules/apps/tmux

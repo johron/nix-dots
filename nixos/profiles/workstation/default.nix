@@ -56,7 +56,7 @@
 
     inputs.something-x.packages.${pkgs.stdenv.hostPlatform.system}.something-x
     inputs.onthespot.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.nori.packages.${pkgs.stdenv.hostPlatform.system}.nori-desktop
+    inputs.grieg.packages.${pkgs.system}.default
   ];
 
   services.samba = {
