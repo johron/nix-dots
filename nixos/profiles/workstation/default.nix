@@ -53,6 +53,7 @@
     slack
     rage
     signal-desktop
+    lmstudio
 
     inputs.something-x.packages.${pkgs.stdenv.hostPlatform.system}.something-x
     inputs.onthespot.packages.${pkgs.stdenv.hostPlatform.system}.default
