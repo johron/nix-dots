@@ -55,7 +55,7 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	match = { class = "github-johron-grieg-MainKt" },
+	match = { class = "github.johron.grieg" },
 	workspace = "12",
 })
 

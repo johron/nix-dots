@@ -1,4 +1,5 @@
 {
+  pkgs,
   lib,
   stdenvNoCC,
   fetchurl,
@@ -13,16 +14,18 @@
 
 let
   discord = {
-    version = "0.1.0.2498";
     distro = "2.0.1";
     channel = "development";
     sha256 = "1c12ce8e1bc7c5b6a90bcc2de2cf85f51de03947c76538f117e437ce8fa523d7";
   };
-  loaderHash = "sha256-oATc3veZGv+tT30+uqU2FXZuZ3Tm5eCVXvt7J48EuLA=";
+  sunbird = {
+    version = "0.8.2";
+    hash = "sha256-0NM9h9K96VBOuFgEIo6bkCXHTLNuIVsXlbWBk7rrmrg=";
+  };
 
   discord-phoenix = stdenvNoCC.mkDerivation {
     pname = "discord-phoenix-unwrapped";
-    inherit (discord) version;
+    inherit (sunbird) version;
 
     src = fetchurl {
       url = "https://${discord.channel}.dl2.discordapp.net/distro/phoenix/${discord.channel}/linux/x64/${discord.distro}/full.distro";
@@ -46,8 +49,8 @@ let
   };
 
   loader = fetchurl {
-    url = "https://assets.sunbird.tools/plugins/libphoenix-linux-x86_64.so";
-    hash = loaderHash;
+    url = "https://github.com/sunbird-tools/sunbird/releases/download/v${sunbird.version}/libphoenix-linux-x86_64.so";
+    hash = sunbird.hash;
   };
 
   fhs = buildFHSEnv (
@@ -97,7 +100,7 @@ let
   };
 in
 symlinkJoin {
-  name = "sunbird-${discord.version}";
+  name = "sunbird-${sunbird.version}";
   paths = [
     fhs
     gate
