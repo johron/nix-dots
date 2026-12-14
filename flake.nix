@@ -21,7 +21,9 @@
     };
     onthespot.url = "github:johron/onthespot";
     sops-nix.url = "github:Mic92/sops-nix";
+
     grieg.url = "github:johron/grieg";
+    plis.url = "github:johron/plis";
 
     dux = {
       url = "github:duxlabs-dev/dux-shell/stable";
