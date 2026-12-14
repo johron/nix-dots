@@ -292,11 +292,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797159921,
-        "narHash": "sha256-V3nJYsUpcrnH/gj1WV//eaeP+28wuIsUT4oaHx9lAxo=",
+        "lastModified": 1797188328,
+        "narHash": "sha256-1yYrm95VU5M5QHc9lHsDfaz8JhlgK5t7yy/N61ixwWU=",
         "owner": "johron",
         "repo": "grieg",
-        "rev": "081c3a7070ee08f8777d14caf17ccdaad8c23281",
+        "rev": "bfc4b3721661d280ec25bfb212b83da655fb1a6a",
         "type": "github"
       },
       "original": {
