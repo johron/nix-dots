@@ -29,10 +29,13 @@ let
       ];
     };
   };
+
+  useSteel = false;
 in
 {
   imports = [
     ./darcula-intellij.nix
+    inputs.helix-plugins.homeManagerModules.default
   ];
 
   home.packages = with pkgs; [
@@ -40,8 +43,22 @@ in
     biome
   ];
 
+  xdg.configFile."helix/init.scm" = lib.mkIf useSteel {
+    source = ./steel/init.scm;
+  };
+
   programs.helix = {
     enable = true;
+    defaultEditor = true;
+
+    package = if useSteel then pkgs.steelix else pkgs.helix;
+
+    plugins = lib.mkIf useSteel (
+      with pkgs.helixPlugins;
+      [
+        grove-hx
+      ]
+    );
 
     extraPackages = with pkgs; [
       lua-language-server

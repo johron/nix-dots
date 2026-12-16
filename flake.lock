@@ -270,7 +270,7 @@
     },
     "flake-utils_3": {
       "inputs": {
-        "systems": "systems_5"
+        "systems": "systems_6"
       },
       "locked": {
         "lastModified": 1731533236,
@@ -292,16 +292,37 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797188328,
-        "narHash": "sha256-1yYrm95VU5M5QHc9lHsDfaz8JhlgK5t7yy/N61ixwWU=",
+        "lastModified": 1797344894,
+        "narHash": "sha256-15pDoySHQ/2HeDvN6TxFFn4Jl7E00LEghZVJQ+Kt8cQ=",
         "owner": "johron",
         "repo": "grieg",
-        "rev": "bfc4b3721661d280ec25bfb212b83da655fb1a6a",
+        "rev": "face290281e68cc75ed65c4567c1edcf16aed962",
         "type": "github"
       },
       "original": {
         "owner": "johron",
         "repo": "grieg",
+        "type": "github"
+      }
+    },
+    "helix-plugins": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "systems": "systems_2"
+      },
+      "locked": {
+        "lastModified": 1795705166,
+        "narHash": "sha256-yFSfc2bQeXTeB4kKiUxuWdkMvZr2hhVEuIGM1NQZoPw=",
+        "owner": "maxschipper",
+        "repo": "helix-plugins-nix",
+        "rev": "31001111b14134330a2315378a024daaa95c66f7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "maxschipper",
+        "repo": "helix-plugins-nix",
         "type": "github"
       }
     },
@@ -495,7 +516,7 @@
       "inputs": {
         "flake-parts": "flake-parts_2",
         "nixpkgs": "nixpkgs_3",
-        "systems": "systems_3"
+        "systems": "systems_4"
       },
       "locked": {
         "lastModified": 1796767873,
@@ -536,11 +557,11 @@
         "zls": "zls"
       },
       "locked": {
-        "lastModified": 1797241361,
-        "narHash": "sha256-0exh9zaygqxZWL1uW88edxVC0JCGMTlJDW7InbdNlOA=",
+        "lastModified": 1797280117,
+        "narHash": "sha256-9iaAZ7phEo/rFAmiMZV+G8ET4WDAsezxRMU6HXKjd+I=",
         "owner": "johron",
         "repo": "plis",
-        "rev": "1d40b5b186cd4c5040144380568bcb2b6d9dc3e0",
+        "rev": "bb2180375194a92f006a9505bb049f3618fc4f44",
         "type": "github"
       },
       "original": {
@@ -555,6 +576,7 @@
         "dux-files": "dux-files",
         "dux-greeter": "dux-greeter",
         "grieg": "grieg",
+        "helix-plugins": "helix-plugins",
         "home-manager": "home-manager",
         "mangowm": "mangowm",
         "nix-flatpak": "nix-flatpak",
@@ -573,7 +595,7 @@
           "mangowm",
           "nixpkgs"
         ],
-        "systems": "systems_2"
+        "systems": "systems_3"
       },
       "locked": {
         "lastModified": 1782624992,
@@ -645,6 +667,21 @@
     },
     "systems_2": {
       "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "systems_3": {
+      "locked": {
         "lastModified": 1689347949,
         "narHash": "sha256-12tWmuL2zgBgZkdoB6qXZsgJEH9LR3oUgpaQq2RbI80=",
         "owner": "nix-systems",
@@ -658,7 +695,7 @@
         "type": "github"
       }
     },
-    "systems_3": {
+    "systems_4": {
       "flake": false,
       "locked": {
         "lastModified": 1791244623,
@@ -675,7 +712,7 @@
         "type": "github"
       }
     },
-    "systems_4": {
+    "systems_5": {
       "flake": false,
       "locked": {
         "lastModified": 1681028828,
@@ -691,7 +728,7 @@
         "type": "github"
       }
     },
-    "systems_5": {
+    "systems_6": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
@@ -710,7 +747,7 @@
       "inputs": {
         "flake-compat": "flake-compat_2",
         "nixpkgs": "nixpkgs_6",
-        "systems": "systems_4"
+        "systems": "systems_5"
       },
       "locked": {
         "lastModified": 1796472925,

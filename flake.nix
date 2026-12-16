@@ -37,6 +37,11 @@
       url = "github:duxlabs-dev/dux-files";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    helix-plugins = {
+      url = "github:maxschipper/helix-plugins-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -50,7 +55,7 @@
       lib = inputs.nixpkgs.lib;
       hosts = import ./config/hosts.nix;
 
-      overlays = [ ];
+      overlays = [ inputs.helix-plugins.overlays.default ];
 
       mkHomeConfigurations =
         {

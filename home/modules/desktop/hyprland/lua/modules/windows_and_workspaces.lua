@@ -39,10 +39,10 @@ hl.window_rule({
 --     float = true,
 -- })
 
--- hl.window_rule({
---     match = { class = "vesktop" },
---     workspace = "11"
--- })
+hl.window_rule({
+	match = { class = "vesktop" },
+	workspace = "11",
+})
 
 hl.window_rule({
 	match = { class = "sunbird" },
