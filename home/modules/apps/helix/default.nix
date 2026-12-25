@@ -103,7 +103,28 @@ in
         bufferline = "always";
         cursorline = true;
 
-        lsp.display-inlay-hints = true;
+        rainbow-brackets = true; # Helix built from source
+        end-of-line-diagnostics = "hint"; # Helix built from source
+
+        lsp = {
+          auto-document-highlight = true; # Helix built from source
+          display-inlay-hints = true;
+        };
+
+        word-completion = {
+          # Helix built from source
+          enable = true;
+          trigger-length = 3;
+        };
+
+        inline-diagnostics.cursor-line = "warning";
+
+        file-explorer = {
+          # Helix built from source
+          flatten-dirs = true;
+          git-ignore = true;
+        };
+
         cursor-shape = {
           normal = "block";
           insert = "bar";

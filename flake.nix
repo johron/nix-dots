@@ -38,6 +38,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    helix.url = "github:helix-editor/helix/master";
     helix-plugins = {
       url = "github:maxschipper/helix-plugins-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -55,7 +56,16 @@
       lib = inputs.nixpkgs.lib;
       hosts = import ./config/hosts.nix;
 
-      overlays = [ inputs.helix-plugins.overlays.default ];
+      overlays = [
+        inputs.helix-plugins.overlays.default
+        inputs.helix.overlays.default
+
+        (final: prev: {
+          helix = prev.helix.override {
+            includeGrammarIf = grammar: grammar.name != "perl";
+          };
+        })
+      ];
 
       mkHomeConfigurations =
         {
