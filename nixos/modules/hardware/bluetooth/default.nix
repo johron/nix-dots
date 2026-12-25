@@ -7,7 +7,8 @@
       General = {
         Enable = "Source,Sink,Media,Socket";
         AutoConnect = true;
-        FastConnectable = true; 
+        FastConnectable = true;
+        Experimental = false;
       };
     };
   };
@@ -15,5 +16,9 @@
 
   boot.extraModprobeConfig = ''
     options btusb enable_autosuspend=0
+  '';
+
+  services.udev.extraRules = ''
+    ACTION=="add", SUBSYSTEM=="usb", ATTR{bDeviceClass}=="e0", ATTR{bDeviceSubClass}=="01", ATTR{bDeviceProtocol}=="01", ATTR{power/control}="on"
   '';
 }
